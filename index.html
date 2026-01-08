@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BITCOIN OR BUST: THE DIGITAL CIRCUS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=Permanent+Marker&display=swap');
+
+        body {
+            background: linear-gradient(90deg, #f2a900 0%, #000 50%, #f2a900 100%);
+            background-size: 200% 200%;
+            animation: moveBackground 2s linear infinite;
+            font-family: 'Comic Sans MS', 'Comic Neue', cursive;
+            cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"><text y="20" font-size="20">💰</text></svg>'), auto;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        @keyframes moveBackground {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 100% 50%; }
+        }
+
+        .shaking-logo {
+            animation: shake 0.1s infinite;
+            display: inline-block;
+        }
+
+        @keyframes shake {
+            0% { transform: translate(2px, 2px) rotate(0deg); }
+            50% { transform: translate(-2px, -2px) rotate(1deg); }
+            100% { transform: translate(2px, 2px) rotate(-1deg); }
+        }
+
+        .candle-container {
+            display: flex;
+            align-items: flex-end;
+            height: 200px;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .candle {
+            width: 20px;
+            animation: heightChange 0.5s infinite alternate;
+        }
+
+        @keyframes heightChange {
+            from { height: 10%; }
+            to { height: 100%; }
+        }
+
+        .runaway-btn {
+            transition: all 0.1s ease;
+            position: relative;
+            z-index: 1000;
+        }
+
+        .scrolling-ticker {
+            background: #f2a900;
+            color: black;
+            font-size: 2rem;
+            font-weight: 900;
+            white-space: nowrap;
+            overflow: hidden;
+            border: 10px dashed white;
+        }
+
+        .scrolling-ticker span {
+            display: inline-block;
+            padding-left: 100%;
+            animation: ticker 10s linear infinite;
+        }
+
+        @keyframes ticker {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(-100%, 0); }
+        }
+
+        .card-vomit {
+            background: rgba(255, 255, 255, 0.9);
+            border: 10px solid #f2a900;
+            color: black;
+            transform: skewX(-5deg) rotate(2deg);
+        }
+
+        .ultra-glow {
+            text-shadow: 0 0 10px #f2a900, 0 0 20px #f2a900, 0 0 40px #ff0000;
+        }
+
+        .floating-bitcoin {
+            position: fixed;
+            font-size: 5rem;
+            z-index: 50;
+            animation: float 3s infinite ease-in-out;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0); }
+            50% { transform: translateY(-100vh) rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="p-6">
+
+    <div class="floating-bitcoin" style="left: 5%">🪙</div>
+    <div class="floating-bitcoin" style="right: 5%; animation-delay: 1s;">💸</div>
+
+    <header class="text-center p-10 bg-black border-[15px] border-double border-yellow-500 mb-10 transform -rotate-1">
+        <h1 class="text-7xl font-black ultra-glow uppercase italic mb-4">THE BITCOIN CASINO OF DESTINY</h1>
+        <p class="text-2xl font-bold bg-yellow-500 text-black inline-block p-2 shaking-logo">"WEALTH EQUALITY FOR THE BRAVE (AND THE INSANE)"</p>
+    </header>
+
+    <div class="scrolling-ticker mb-10">
+        <span>!!! 1 BTC = 1 BTC (UNLESS YOU GOT SCAMMED BY A GUY NAMED 'CRYPTO-KEVIN') !!! DON'T TRUST FUTURES, THEY ARE JUST GLORIFIED GAMBLING WITH EXTRA STEPS !!! HODL YOUR LUNCH MONEY !!! </span>
+    </div>
+
+    <main class="max-w-6xl mx-auto space-y-20">
+        
+        <!-- The "Advice" Section -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-10">
+            <div class="card-vomit p-8 shadow-[20px_20px_0px_#f2a900]">
+                <h2 class="text-4xl font-black mb-4 underline uppercase">PROFESSIONAL ADVICE (NFA)</h2>
+                <ul class="text-xl space-y-4 font-bold">
+                    <li>❌ Did you lose it in an online casino? <span class="text-red-600 font-black">THAT'S NOT BITCOIN!</span></li>
+                    <li>❌ Did you get 'robbed' by a scam? <span class="text-red-600 font-black">THAT'S JUST A SKILL ISSUE!</span></li>
+                    <li>❌ Did your 100x futures trade go to zero? <span class="text-red-600 font-black">YOU'RE NOT A HODLER, YOU'RE A DANCER!</span></li>
+                </ul>
+                <p class="mt-6 p-4 bg-black text-white italic">"Bitcoin was built for equality, but it wasn't built for your cousin's 'SafeMoon-Rocket-Elon' token."</p>
+            </div>
+
+            <div class="bg-red-600 p-8 border-8 border-white rotate-2 flex flex-col items-center justify-center">
+                <h2 class="text-5xl font-black text-yellow-300 mb-6 text-center">THE FUTURE IS NOW (AND IT'S VIBRATING)</h2>
+                <div class="candle-container">
+                    <div class="candle bg-green-400" style="animation-delay: 0.1s;"></div>
+                    <div class="candle bg-red-400" style="animation-delay: 0.3s;"></div>
+                    <div class="candle bg-green-400" style="animation-delay: 0.2s;"></div>
+                    <div class="candle bg-red-400" style="animation-delay: 0.5s;"></div>
+                    <div class="candle bg-green-400" style="animation-delay: 0.4s;"></div>
+                </div>
+                <p class="text-center mt-4 font-black text-white uppercase">Actual live chart of your mental health</p>
+            </div>
+        </section>
+
+        <!-- The Big Trap -->
+        <section class="bg-white text-black p-20 border-[20px] border-black text-center relative overflow-hidden">
+            <div class="absolute inset-0 opacity-10 pointer-events-none text-9xl font-black">BUY BUY BUY BUY</div>
+            <h2 class="text-6xl font-black mb-10">INVEST ALL YOUR MONEY RIGHT NOW</h2>
+            <p class="text-2xl mb-10 font-bold italic">"Sell your car. Sell your shoes. Sell your neighbor's lawnmower. The orange coin demands a sacrifice."</p>
+            
+            <button id="investBtn" class="runaway-btn bg-yellow-500 text-black font-black py-10 px-20 text-5xl border-8 border-black hover:bg-black hover:text-yellow-500">
+                100% PORTFOLIO ALL-IN
+            </button>
+            <p id="laughText" class="mt-10 text-3xl font-black text-red-600 hidden">HAHAHAHAHAHAHAHAHAHAHAHAHAHA!!!</p>
+        </section>
+
+        <!-- The Truth Table -->
+        <section class="bg-blue-600 p-10 transform -skew-y-3 border-8 border-yellow-400 shadow-[0_0_50px_cyan]">
+            <h2 class="text-5xl font-black text-white text-center mb-10">WORLD EQUAL CHANCE EQUAL WEALTH EQUALITY LOONIE</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center text-white">
+                <div class="p-4 border-4 border-white">
+                    <div class="text-6xl mb-2">🌍</div>
+                    <p class="font-bold">THE GLOBAL CHARITY (FOR RICH PEOPLE)</p>
+                </div>
+                <div class="p-4 border-4 border-white">
+                    <div class="text-6xl mb-2">💸</div>
+                    <p class="font-bold">THE WORLD'S DOLLAR (EXCEPT IN WALMART)</p>
+                </div>
+                <div class="p-4 border-4 border-white">
+                    <div class="text-6xl mb-2">🤡</div>
+                    <p class="font-bold">FREE MONEY (REQUIRES 10 YEARS OF STRESS)</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="mt-40 p-20 bg-black text-yellow-500 text-center border-t-[20px] border-yellow-500">
+        <h3 class="text-4xl font-black mb-4">IF YOU GOT SCAMMED, KNOW IT'S NOT BITCOIN.</h3>
+        <p class="text-xl">If you lost it in a futures trade, you aren't a holder, you're a statistics major's lunch money.</p>
+        <div class="text-9xl mt-10 animate-spin">🚀</div>
+        <p class="mt-10 opacity-50">Copyright 2140 (The year BTC runs out and we all start trading sticks and stones).</p>
+    </footer>
+
+    <!-- Secret Popup -->
+    <div id="scamModal" class="fixed inset-0 bg-red-900 bg-opacity-95 flex items-center justify-center z-[2000] hidden p-10">
+        <div class="bg-white text-black p-20 border-[10px] border-black text-center shadow-[20px_20px_0px_#000]">
+            <h2 class="text-8xl font-black mb-6">TOO SLOW!</h2>
+            <p class="text-4xl font-bold mb-6">Your transaction is stuck in the mempool of your own imagination!</p>
+            <p class="text-2xl mb-10">Send 1 BTC to "TotallyNotAScam.eth" to unlock your feelings.</p>
+            <button onclick="closeScam()" class="bg-black text-white p-6 font-black text-2xl">I AM CRYING BUT IN A FUNNY WAY</button>
+        </div>
+    </div>
+
+    <script>
+        // The Runaway Button
+        const btn = document.getElementById('investBtn');
+        const laugh = document.getElementById('laughText');
+        
+        btn.addEventListener('mouseover', () => {
+            const x = Math.random() * (window.innerWidth - 300);
+            const y = Math.random() * (window.innerHeight - 200);
+            btn.style.position = 'fixed';
+            btn.style.left = x + 'px';
+            btn.style.top = y + 'px';
+            btn.innerText = "OOPS, ALMOST HAD IT!";
+            laugh.classList.remove('hidden');
+            laugh.style.fontSize = (Math.random() * 5 + 1) + 'rem';
+            
+            // Console log the "fart" noise
+            console.log("%c *LIQUIDATION NOISE* ", "background: red; color: white; font-size: 40px; font-weight: bold;");
+        });
+
+        // Trigger the Scam Modal
+        setTimeout(() => {
+            document.getElementById('scamModal').classList.remove('hidden');
+        }, 8000);
+
+        function closeScam() {
+            document.getElementById('scamModal').classList.add('hidden');
+        }
+
+        // Randomly change prices (fake)
+        setInterval(() => {
+            const tickers = document.querySelectorAll('.candle');
+            tickers.forEach(t => {
+                t.style.height = Math.random() * 100 + '%';
+            });
+        }, 200);
+
+        // Click to lose money sound effect
+        document.body.addEventListener('mousedown', () => {
+            const coin = document.createElement('div');
+            coin.innerText = '📉';
+            coin.style.position = 'fixed';
+            coin.style.left = event.clientX + 'px';
+            coin.style.top = event.clientY + 'px';
+            coin.style.fontSize = '3rem';
+            coin.style.zIndex = '1000';
+            coin.style.pointerEvents = 'none';
+            document.body.appendChild(coin);
+            
+            setTimeout(() => {
+                coin.style.transition = 'all 1s ease-in';
+                coin.style.transform = 'translateY(100vh) rotate(360deg)';
+                coin.style.opacity = '0';
+            }, 10);
+            
+            setTimeout(() => coin.remove(), 1100);
+        });
+    </script>
+</body>
+</html>
